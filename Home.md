@@ -1,37 +1,59 @@
-Sndtone Wiki
-Welcome to the Tone Generator Sndtone wiki! This wiki provides documentation and information about the Tone Generator project.
+# Second Brain
 
-Overview
-The Tone Generator is a simple application that allows users to generate tones with specific frequency and duration. It provides a user-friendly interface to play the generated tones and save them as audio files. Additionally, the application offers visualizations of the waveform and spectrogram of the generated tones.
+*Last synthesized: 2026-10-07 | 1 files | 1 concept pages | offline, zero tokens*
 
-Features
-Generate tones with specified frequency and duration.
-Play the generated tones through the audio output device.
-Save the generated tones as WAV or OGG audio files.
-Visualize the waveform and spectrogram of the generated tones.
-Adjust the frequency and duration parameters through user input.
-Interactive GUI interface built with PyQt5.
-Handle mouse wheel events for easy frequency adjustment.
-Error handling for invalid input and file saving errors.
-Cross-platform compatibility.
-Installation
-To use the Tone Generator, follow these steps:
+> Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
+> Start here, then open one community page. Prefer grep over full reads.
 
-Clone the repository to your local machine.
-Install the required dependencies listed in the requirements.txt file using pip:
+## Vault Overview
 
-pip install -r requirements.txt
-Run the main.py script to launch the Tone Generator application.
-Usage
-Launch the Tone Generator application.
-Enter the desired frequency and duration for the tone.
-Click the "Play" button to hear the generated tone.
-Click the "Save" button to save the tone as an audio file.
-Use the waveform and spectrogram visualizations to analyze the generated tone.
-Contributing
-Contributions to the Tone Generator project are welcome! If you find any issues or have suggestions for improvements, please feel free to submit a pull request or open an issue in the GitHub repository.
+The codebase centres on [`main.py`](https://github.com/grisuno/sndtone/blob/4359508d94edc157e0a328fa473d262ddf6a32b2/main.py). Architecturally it is 1 layers, dominant utility (1 files) across 1 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
-License
-The Tone Generator project is licensed under the [MIT License](https://chat.openai.com/c/LICENSE).
+Communities are self-contained in the resolved import graph; no cross-boundary bridges were recorded.
 
-For more details and information, please refer to the respective sections in the wiki.
+Open work clusters around documentation (0% file coverage), 0 security findings, 0 taint paths, and 3 suggested exploration questions in `queries.md`.
+
+## Stats
+
+| Metric | Value |
+|--------|-------|
+| Files | 1 |
+| Symbols | 6 |
+| Resolved imports | 0 |
+| Languages | py |
+| Communities | 1 |
+| Doc coverage | 0% (0/1 files) |
+| Security findings | 0 |
+| Estimated read cost | ~518 tokens (chars/4, offline so $0) |
+
+## Reading Order
+
+1. Skim Stats and God Nodes below for blast radius.
+2. Open the largest community page first, then follow Connections.
+3. Use `queries.md` for the next question; log the answer there.
+
+```
+grep -rn '<keyword>' index.md community_*.md
+readmenator query "<question>" --target readmenator_sndtone_7zvpslor
+```
+
+## Concept Wiki
+
+- [root (1 files, cohesion 1.00)](community_0_root)
+
+## God Nodes
+
+| File | Score |
+|------|-------|
+| [`main.py`](https://github.com/grisuno/sndtone/blob/4359508d94edc157e0a328fa473d262ddf6a32b2/main.py) | 0.6 |
+
+## Strongest Connections
+
+- No cross-community connections recorded.
+
+## Navigation Tips
+
+- Obsidian Graph View works: every community page links back here.
+- `connections.json` is machine-readable for GraphRAG pipelines.
+- `REPORT.md` states what was extracted vs inferred and current limits.
+- Regenerate offline: `readmenator . --rebuild` (no network, no tokens).
